@@ -16,6 +16,7 @@ public class OrderItem extends DateUpdates{
     private Long id;
     private String sellerID;
     private String productID;
+    private String productName;
     private double amount;
     private int quantity;
     private String status;
